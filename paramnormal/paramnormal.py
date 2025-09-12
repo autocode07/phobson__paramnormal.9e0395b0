@@ -125,7 +125,10 @@ class normal(BaseDist_Mixin):
 
     @staticmethod
     @utils.greco_deco
+    @staticmethod
+    @utils.greco_deco
     def _process_args(mu=None, sigma=None, fit=False):
+        """TODO: Implement this function"""
         loc_key, scale_key = utils._get_loc_scale_keys(fit=fit)
         return {loc_key: mu, scale_key: sigma}
 
