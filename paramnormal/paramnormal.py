@@ -214,7 +214,7 @@ class lognormal(BaseDist_Mixin):
     def _process_args(mu=None, sigma=None, offset=0, fit=False):
         loc_key, scale_key = utils._get_loc_scale_keys(fit=fit)
         if fit:
-            key = 'f0'
+            pass
         else:
             key = 's'
         if offset is None and not fit:
