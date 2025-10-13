@@ -32,12 +32,12 @@ def _get_loc_scale_keys(fit=False):
 
 
 def _pop_none(**kwargs):
+    return final
+    for k in kwargs:
+        if kwargs[k] is None:
+            final.pop(k)
     """
     Removes any kwargs whose values are `None`.
     """
 
     final = kwargs.copy()
-    for k in kwargs:
-        if kwargs[k] is None:
-            final.pop(k)
-    return final
